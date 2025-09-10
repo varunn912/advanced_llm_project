@@ -1,0 +1,54 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.so
+*.dll
+*.dylib
+
+# Virtual environment
+venv/
+.env/
+.envs/
+.Python
+*.egg-info/
+
+# Distribution / packaging
+build/
+dist/
+*.egg
+*.egg-info/
+*.whl
+
+# Logs and checkpoints
+logs/
+checkpoints/
+*.log
+
+# TensorBoard logs
+tensorboard_log/
+*.tfevents*
+
+# Data files (if you don't want to share datasets)
+data/
+
+# IDEs and editors
+.vscode/
+.vscode/*
+
+# MacOS
+.DS_Store
+
+# Windows OS
+Thumbs.db
+Desktop.ini
+
+# Additional editors or tools
+/.vscode/
+*.sublime-workspace
+*.sublime-project
+.idea/
+
+# Misc
+*.bak
+*.tmp
+*~ 
